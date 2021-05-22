@@ -35,6 +35,3 @@ Repositorio del Master de Data Analytics de la Escuela de Empresarios de Valenci
 ### Dataprojects
 
 - [Dataproject 1](https://github.com/juanluishg/dataproject1)
-
-
-Juan Luis Hernández García
