@@ -1,5 +1,7 @@
 # Redes Neuronales Convolucionales: Visión Artificial 
 
+[CNN](https://github.com/juanluishg/edemMDA/tree/master/CNN)
+
 ## Introducción 
 
  
